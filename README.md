@@ -145,6 +145,8 @@ You will see duplicates of ais spewed out if they have multiple most common use 
 
 🟡 [DeepMotion](https://www.deepmotion.com) - 3D Animated motion tracking generation
 
+🔴 [LobbyClip](https://www.lobbyclip.com/) - Two-photo AI generation of short hotel-lobby-style videos for friends, couples and pets
+
 # Music Generation
 🟡 [Suno](https://suno.com) - Music generation
 
